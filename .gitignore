@@ -1,0 +1,21 @@
+
+# Ambienti virtuali
+venv/
+.venv/
+
+# File Python temporanei
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# Dataset
+data/
+
+# Documenti PDF
+*.pdf
